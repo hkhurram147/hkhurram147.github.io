@@ -1,4 +1,4 @@
-/* Colours are sampled from the portrait: navy jumper, green water, red stitching. */
+/* Colours echo the portrait: navy mount, burgundy hood. */
 @font-face {
     font-family: "Mona Sans";
     src: url("../fonts/mona-sans.woff2") format("woff2");
@@ -102,16 +102,14 @@ nav a:hover::after, nav a[aria-current]::after { transform: none; }
 .menu-btn { display: none; min-height: 44px; padding: 0 0 0 10px; font: inherit; font-weight: 600; color: inherit; background: none; border: 0; cursor: pointer; }
 
 /* Hero */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) 46vw; min-height: min(calc(100svh - 72px), 900px); }
-.hero-text { display: flex; flex-direction: column; justify-content: center; padding: 48px 5vw 48px var(--gutter); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) clamp(280px, 29vw, 400px); gap: 6vw; align-items: center; min-height: min(calc(100svh - 72px), 780px); padding: 48px var(--gutter); }
 .hero h1 { font-size: clamp(3.1rem, 7vw, 6.6rem); line-height: .96; letter-spacing: -.035em; font-stretch: 116%; }
 .hero .lead { margin-top: 28px; max-width: 31em; }
 .hero-copy { margin-top: 16px; max-width: 34em; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 .now { display: flex; align-items: center; gap: 14px; margin-top: 44px; font-size: .97rem; line-height: 1.4; }
 .now img, .job-who img { border-radius: 9px; flex: none; }
-.hero-photo { position: relative; overflow: hidden; }
-.hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 45%; }
+.hero-photo img { width: 100%; border-radius: 18px; }
 
 /* Sections */
 .band { padding: clamp(72px, 9vw, 136px) var(--gutter); }
@@ -241,12 +239,10 @@ input:focus, textarea:focus { outline: none; border-color: var(--water); }
     .hero-text > :nth-child(3) { animation-delay: .16s; }
     .hero-text > :nth-child(4) { animation-delay: .24s; }
     .hero-text > :nth-child(5) { animation-delay: .32s; }
-    @keyframes open { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+    @keyframes open { from { clip-path: inset(0 0 100% 0 round 18px); } to { clip-path: inset(0 round 18px); } }
     @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
     @supports (animation-timeline: view()) {
-        .hero-photo img { animation: drift linear both; animation-timeline: scroll(); animation-range: 0 100vh; }
         .wide .shot img { animation: settle linear both; animation-timeline: view(); animation-range: entry 0% cover 60%; }
-        @keyframes drift { to { transform: translateY(9%) scale(1.06); } }
         @keyframes settle { from { transform: scale(1.14); } }
     }
 }
@@ -276,10 +272,8 @@ input:focus, textarea:focus { outline: none; border-color: var(--water); }
     nav a::after { display: none; }
     nav a[aria-current] { color: var(--accent); }
 
-    .hero { display: flex; flex-direction: column-reverse; min-height: 0; }
-    .hero-photo { height: min(48svh, 92vw); }
-    .hero-photo img { object-position: 50% 42%; }
-    .hero-text { padding: 28px var(--gutter) 0; }
+    .hero { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 26px; min-height: 0; padding-block: 20px 0; }
+    .hero-photo { width: 200px; }
     .hero h1 { font-size: clamp(2.9rem, 14.5vw, 5.5rem); }
     .hero .lead { margin-top: 18px; }
     .hero-copy { display: block; }
