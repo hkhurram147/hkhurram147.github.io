@@ -2,710 +2,324 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#fdfdfd" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)">
-    <title>Hassan Khurram | Data Scientist & Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Hassan Khurram | Data Scientist &amp; Engineer</title>
     <meta name="description" content="Hassan Khurram — Engineering Science (Machine Intelligence) graduate from the University of Toronto, building data-driven analytics and machine learning solutions.">
-    <link rel="icon" href="images/uoft-logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css?v=20260903">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:title" content="Hassan Khurram | Data Scientist &amp; Engineer">
+    <meta property="og:description" content="Data analytics, machine learning and cloud engineering in Toronto.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hkhurram147.github.io/">
+    <meta property="og:image" content="https://hkhurram147.github.io/images/share.jpg">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=20261225">
 
-    <!-- Apply saved theme before first paint to avoid a flash -->
+    <!-- Apply the saved theme before first paint to avoid a flash -->
     <script>
-      (function () {
-        var theme = localStorage.getItem('theme');
-        if (!theme) {
-          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        }
-        document.documentElement.setAttribute('data-theme', theme);
-      })();
+        (function (d) {
+            var t;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            d.setAttribute('data-theme', t);
+            d.classList.add('js');
+        })(document.documentElement);
     </script>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLJ28W25HB"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
 
-      gtag('config', 'G-XLJ28W25HB');
+        gtag('config', 'G-XLJ28W25HB');
     </script>
 </head>
 <body>
-    <div class="scroll-progress" aria-hidden="true"></div>
-    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
-
+    <a class="skip" href="#main">Skip to content</a>
     <header class="site-header" id="siteHeader">
-        <nav class="nav-pill" aria-label="Primary">
-            <a href="#home" class="logo" aria-label="Home">HK</a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home" class="active">Home</a></li>
+        <a class="brand" href="#top">Hassan Khurram</a>
+        <nav id="siteNav" aria-label="Primary">
+            <ul>
                 <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="nav-actions">
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
-                    <span></span><span></span>
-                </button>
-            </div>
         </nav>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme">
+            <svg class="i sun" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg>
+            <svg class="i moon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M20 14.5A8.3 8.3 0 0 1 9.5 4 8.3 8.3 0 1 0 20 14.5z"/></svg>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
     </header>
 
-    <!-- ===================== HERO ===================== -->
-    <section id="home" class="hero">
-        <div class="hero-bg" aria-hidden="true">
-            <div class="hero-grid"></div>
-            <div class="hero-blob hero-blob-1"></div>
-            <div class="hero-blob hero-blob-2"></div>
+    <main id="main">
+    <section class="hero" id="top">
+        <div class="hero-text">
+            <h1>Hassan Khurram</h1>
+            <p class="lead">Data scientist and cloud developer, with a degree in Engineering Science (Machine Intelligence) from the University of Toronto.</p>
+            <p class="hero-copy">I transform data into insight and insight into action, building scalable, business-focused solutions that uncover patterns, drive decisions, and solve complex real-world problems.</p>
+            <div class="actions">
+                <a class="btn" href="#projects">View my work</a>
+                <a class="btn quiet" href="Hassan_Khurram_Resume.pdf" download>Download CV</a>
+            </div>
+            <p class="now"><img src="images/images.png" alt="" width="36" height="36"><span>Currently a Developer at Scotiabank<br><span class="muted">Cloud Engineering, Core Banking Technology</span></span></p>
         </div>
-
-        <div class="container hero-content">
-            <div class="hero-text" id="heroText">
-                <p class="hello-text">Hello, I'm</p>
-                <h1 class="hero-name">Hassan <span class="last-name">Khurram</span></h1>
-                <p class="hero-roles"><span class="typed-text" id="typedText" data-roles="Data Scientist|Machine Learning Engineer|Cloud Developer|AI Builder"></span><span class="typed-caret" aria-hidden="true"></span></p>
-                <p class="hero-subtitle">Engineering Science (Machine Intelligence) Graduate from the University of Toronto</p>
-                <p class="hero-description">
-                    I transform data into insight and insight into action.
-                    Blending advanced analytics with AI&nbsp;/ machine learning, I build scalable, business-focused solutions that uncover patterns, drive decisions, and solve complex real-world problems.
-                </p>
-                <div class="cta-buttons">
-                    <a href="#projects" class="btn primary">View My Work <i class="fas fa-arrow-right"></i></a>
-                    <a href="Hassan_Khurram_Resume.pdf" download class="btn secondary">Download CV <i class="fas fa-download"></i></a>
-                </div>
-                <div class="social-icons">
-                    <a href="https://github.com/hkhurram147" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/hkhurram147" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:hkhurram122@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
-                </div>
-            </div>
-
-            <div class="profile-area" id="profileArea">
-                <div class="profile-halo" aria-hidden="true"></div>
-                <div class="profile-circle">
-                    <img src="images/IMG_0930.jpg" alt="Hassan Khurram">
-                </div>
-                <div class="profile-chip profile-chip-1" aria-hidden="true"><i class="fas fa-brain"></i> Machine Learning</div>
-                <div class="profile-chip profile-chip-2" aria-hidden="true"><i class="fas fa-cloud"></i> Cloud &amp; Data</div>
-                <div class="profile-chip profile-chip-3" aria-hidden="true"><i class="fas fa-file-alt"></i> AAAI 2023</div>
-            </div>
-        </div>
-
-        <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><i class="fas fa-chevron-down"></i></a>
-    </section>
-
-    <!-- ===================== TECH MARQUEE ===================== -->
-    <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-            <span>Python</span><i></i><span>PyTorch</span><i></i><span>TensorFlow</span><i></i><span>Scikit-learn</span><i></i>
-            <span>AWS</span><i></i><span>Google Cloud</span><i></i><span>Kubernetes</span><i></i><span>Docker</span><i></i>
-            <span>BigQuery</span><i></i><span>PySpark</span><i></i><span>Airflow</span><i></i><span>SQL</span><i></i>
-            <span>LLMs</span><i></i><span>RAG</span><i></i><span>Spring Boot</span><i></i><span>React</span><i></i>
-            <span>Python</span><i></i><span>PyTorch</span><i></i><span>TensorFlow</span><i></i><span>Scikit-learn</span><i></i>
-            <span>AWS</span><i></i><span>Google Cloud</span><i></i><span>Kubernetes</span><i></i><span>Docker</span><i></i>
-            <span>BigQuery</span><i></i><span>PySpark</span><i></i><span>Airflow</span><i></i><span>SQL</span><i></i>
-            <span>LLMs</span><i></i><span>RAG</span><i></i><span>Spring Boot</span><i></i><span>React</span><i></i>
-        </div>
-    </div>
-
-    <!-- ===================== ABOUT ===================== -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="section-head" data-reveal="up">
-                <span class="section-eyebrow">01 · Who I Am</span>
-                <h2 class="section-title" data-split>About Me</h2>
-            </div>
-            <div class="about-grid">
-                <div class="about-text" data-reveal="left">
-                    <p>I'm a data and analytics practitioner and a new graduate with a BASc in Engineering Science (Machine Intelligence major) from the University of Toronto. With experience as a Data Scientist at Scotiabank, projects, and a background in research, I specialize in building scalable data-driven analytics and machine learning solutions that drive business value.</p>
-                    <p>My expertise includes predictive modeling, optimization algorithms, and data pipeline engineering. I'm passionate about translating complex data problems into actionable insights and developing innovative AI solutions.</p>
-                    <div class="keywords-container" data-stagger>
-                        <span class="keyword">Data Analytics</span>
-                        <span class="keyword">Data Science &amp; Engineering</span>
-                        <span class="keyword">ML Engineering</span>
-                        <span class="keyword">AI Development</span>
-                        <span class="keyword">Research</span>
-                    </div>
-                </div>
-                <div class="stats-container" data-stagger>
-                    <div class="stat-item">
-                        <div class="stat-number">4+</div>
-                        <div class="stat-label">Years Academic Experience</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">5+</div>
-                        <div class="stat-label">Projects Completed</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">2+</div>
-                        <div class="stat-label">Years of Work Experience</div>
-                    </div>
-                    <div class="stat-item stat-now">
-                        <div class="stat-now-label"><span class="live-dot"></span> Currently</div>
-                        <div class="stat-now-role">Developer @ Scotiabank</div>
-                        <div class="stat-label">Cloud Engineering · Core Banking Technology</div>
-                    </div>
-                </div>
-            </div>
+        <div class="hero-photo">
+            <img src="images/hassan-1500.webp" srcset="images/hassan-800.webp 800w, images/hassan-1500.webp 1500w" sizes="(max-width: 860px) 100vw, 46vw" width="1500" height="2000" alt="Hassan Khurram standing by the water with mountains behind" fetchpriority="high">
         </div>
     </section>
 
-    <!-- ===================== EDUCATION ===================== -->
-    <section id="education" class="education-section">
-        <div class="container">
-            <div class="section-head" data-reveal="up">
-                <span class="section-eyebrow">02 · Background</span>
-                <h2 class="section-title" data-split>Education</h2>
-            </div>
-            <div class="education-card" data-reveal="scale">
-                <div class="education-header">
-                    <div class="education-logo">
-                        <img src="images/uoft-logo.svg" alt="University of Toronto">
-                    </div>
-                    <div class="education-info">
-                        <h3>University of Toronto</h3>
-                        <p>BASc in Engineering Science, Machine Intelligence Major</p>
-                        <p class="education-meta"><i class="fas fa-graduation-cap"></i> Graduated April 2025 &nbsp;·&nbsp; <i class="fas fa-map-marker-alt"></i> Toronto, Canada</p>
+    <section class="band about" id="about">
+        <h2 data-r>About me</h2>
+        <div class="about-copy" data-r>
+            <p class="big">I'm a data and analytics practitioner with a BASc in Engineering Science from the University of Toronto. With experience as a Data Scientist at Scotiabank and a background in research, I specialize in scalable analytics and machine learning solutions that drive business value.</p>
+            <p>My expertise includes predictive modeling, optimization algorithms, and data pipeline engineering. I'm passionate about translating complex data problems into actionable insights and developing innovative AI solutions.</p>
+        </div>
+        <dl class="stats" data-r>
+            <div><dt>years of academic experience</dt><dd>4+</dd></div>
+            <div><dt>projects completed</dt><dd>5+</dd></div>
+            <div><dt>years of work experience</dt><dd>2+</dd></div>
+        </dl>
+    </section>
+
+    <section class="band" id="experience">
+        <h2 data-r>Experience</h2>
+        <div class="jobs">
+            <article class="job" data-r>
+                <p class="job-date">Sep 2024 – Present</p>
+                <div class="job-who">
+                    <img src="images/images.png" alt="" width="44" height="44" loading="lazy">
+                    <div>
+                        <h3>Developer</h3>
+                        <p class="job-co">Scotiabank</p>
+                        <p class="muted">Cloud Engineering, Core Banking Technology</p>
                     </div>
                 </div>
-                <div class="education-cta">
-                    <a href="courses.html" class="btn secondary">
-                        View Key Courses <i class="fas fa-arrow-right"></i>
-                    </a>
+                <div class="job-what">
+                    <ul><li>Design and maintain cloud-native services that support high-availability core banking workloads.</li><li>Build and operate microservices on AWS with Kubernetes-based deployment and scaling patterns.</li><li>Improve CI/CD delivery and work across teams to keep infrastructure secure, resilient, and production-ready.</li></ul>
+                    <p class="tags">AWS, Kubernetes, Microservices</p>
                 </div>
-            </div>
+            </article>
+            <article class="job" data-r>
+                <p class="job-date">May 2023 – Aug 2024</p>
+                <div class="job-who">
+                    <img src="images/images.png" alt="" width="44" height="44" loading="lazy">
+                    <div>
+                        <h3>Data Scientist Intern</h3>
+                        <p class="job-co">Scotiabank</p>
+                        <p class="muted">Marketing Analytics, Machine Learning Delivery</p>
+                    </div>
+                </div>
+                <div class="job-what">
+                    <ul><li>Designed and deployed machine learning models for marketing optimization with measurable accuracy gains.</li><li>Built scalable data pipelines using BigQuery, Vertex AI, and PySpark to reduce processing time.</li><li>Supported MLOps workflows with Apache Airflow and surfaced results through reporting dashboards.</li></ul>
+                    <p class="tags">ML, BigQuery, PySpark</p>
+                </div>
+            </article>
+            <article class="job" data-r>
+                <p class="job-date">May 2022 – Aug 2022</p>
+                <div class="job-who">
+                    <img src="images/uoft-logo.svg" alt="" width="44" height="44" loading="lazy">
+                    <div>
+                        <h3>Undergraduate Research Assistant</h3>
+                        <p class="job-co">University of Toronto</p>
+                        <p class="muted">Optimization Research, Applied ML</p>
+                    </div>
+                </div>
+                <div class="job-what">
+                    <ul><li>Developed a scalable clustering approach using mixed-integer programming for complex real-world datasets.</li><li>Co-authored research accepted to the AAAI 2023 Conference.</li><li>Built optimization scripts to improve robustness, performance, and sensitivity to outliers.</li></ul>
+                    <p class="tags">Optimization, Research, AAAI</p>
+                </div>
+            </article>
+            <article class="job" data-r>
+                <p class="job-date">Jan 2021 – Apr 2021</p>
+                <div class="job-who">
+                    <img src="images/uoft-logo.svg" alt="" width="44" height="44" loading="lazy">
+                    <div>
+                        <h3>Project Lead</h3>
+                        <p class="job-co">University of Toronto Machine Intelligence Club</p>
+                        <p class="muted">Applied Audio ML, Student Team Leadership</p>
+                    </div>
+                </div>
+                <div class="job-what">
+                    <ul><li>Led a team of five students on an audio sequence modeling project for environmental noise detection.</li><li>Optimized a pre-trained deep learning model and improved classification performance.</li><li>Presented practical results to Aercoustics Engineering Ltd. for environmental analysis use cases.</li></ul>
+                    <p class="tags">Leadership, Audio ML</p>
+                </div>
+            </article>
         </div>
     </section>
 
-    <!-- ===================== EXPERIENCE ===================== -->
-    <section id="experience" class="timeline-section">
-        <div class="container">
-            <div class="section-head" data-reveal="up">
-                <span class="section-eyebrow">03 · Career</span>
-                <h2 class="section-title" data-split>Experience</h2>
+    <section class="band" id="projects">
+        <h2 data-r>Projects</h2>
+
+        <article class="project wide">
+            <div class="shot" data-r><img src="project_images/home-ai.webp" alt="AI-generated living space with a sofa, kitchen and dining table" width="1536" height="1024" loading="lazy"></div>
+            <div class="project-title" data-r>
+                <h3>Home AI Interior Designer</h3>
+                <p class="result">Winner, AMD Canada-wide Innovation Showcase</p>
             </div>
-            <div class="timeline-container" id="timeline">
-                <div class="timeline-line" aria-hidden="true"><div class="timeline-line-fill"></div></div>
-
-                <div class="timeline-item" data-reveal="up">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-date">Sep 2024 - Present</div>
-                    <div class="timeline-content">
-                        <div class="timeline-header-row">
-                            <h3 class="timeline-title">Scotiabank</h3>
-                            <div class="timeline-logo">
-                                <img src="images/images.png" alt="Scotiabank">
-                            </div>
+            <div class="project-body" data-r>
+                    <p>An app that lets people describe their preferred bedroom style, then uses AI to generate photorealistic visualizations of it.</p>
+                    <p class="tags">Stable Diffusion, GPT-4, DALL-E 3, React, JavaScript, Python</p>
+                    <details>
+                        <summary>Read the full story</summary>
+                        <div class="story">
+                            <dl>
+                                <div><dt>Challenge</dt><dd>Visualizing bedroom designs based on user-provided style descriptions is often difficult and requires expensive interior design consultations.</dd></div>
+                                
+                                <div><dt>Outcome</dt><dd>Won the AMD Canada-wide Innovation Showcase Competition. Users can generate customized bedroom designs in seconds without design expertise.</dd></div>
+                            </dl>
+                            <h4>How it was built</h4>
+                            <ul><li>Fine-tuned Stable Diffusion model specifically for interior bedroom designs</li><li>Flask backend with efficient prompt engineering and image processing pipeline</li><li>React frontend for intuitive user experience and responsive design</li><li>GPT-4 integration to translate user descriptions into optimal prompts for image generation</li><li>Advanced image refinement techniques to ensure photorealistic outputs</li></ul>
+                            
                         </div>
-                        <div class="timeline-role-block">
-                            <p class="timeline-role">Developer</p>
-                            <p class="timeline-team">Cloud Engineering · Core Banking Technology</p>
-                        </div>
-                        <div class="timeline-key-skills">
-                            <span>AWS</span>
-                            <span>Kubernetes</span>
-                            <span>Microservices</span>
-                        </div>
-                        <div class="timeline-description-full">
-                            <ul class="timeline-detail-list">
-                                <li>Design and maintain cloud-native services that support high-availability core banking workloads.</li>
-                                <li>Build and operate microservices on AWS with Kubernetes-based deployment and scaling patterns.</li>
-                                <li>Improve CI/CD delivery and work across teams to keep infrastructure secure, resilient, and production-ready.</li>
-                            </ul>
-                        </div>
-                        <button class="timeline-expand-btn">
-                            View Details <i class="fas fa-chevron-down"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-reveal="up">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-date">May 2023 - Aug 2024</div>
-                    <div class="timeline-content">
-                        <div class="timeline-header-row">
-                            <h3 class="timeline-title">Scotiabank</h3>
-                            <div class="timeline-logo">
-                                <img src="images/images.png" alt="Scotiabank">
-                            </div>
-                        </div>
-                        <div class="timeline-role-block">
-                            <p class="timeline-role">Data Scientist Intern</p>
-                            <p class="timeline-team">Marketing Analytics · Machine Learning Delivery</p>
-                        </div>
-                        <div class="timeline-key-skills">
-                            <span>ML</span>
-                            <span>BigQuery</span>
-                            <span>PySpark</span>
-                        </div>
-                        <div class="timeline-description-full">
-                            <ul class="timeline-detail-list">
-                                <li>Designed and deployed machine learning models for marketing optimization with measurable accuracy gains.</li>
-                                <li>Built scalable data pipelines using BigQuery, Vertex AI, and PySpark to reduce processing time.</li>
-                                <li>Supported MLOps workflows with Apache Airflow and surfaced results through reporting dashboards.</li>
-                            </ul>
-                        </div>
-                        <button class="timeline-expand-btn">
-                            View Details <i class="fas fa-chevron-down"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-reveal="up">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-date">May 2022 - Aug 2022</div>
-                    <div class="timeline-content">
-                        <div class="timeline-header-row">
-                            <h3 class="timeline-title">University of Toronto</h3>
-                            <div class="timeline-logo">
-                                <img src="images/uoft-logo.svg" alt="University of Toronto">
-                            </div>
-                        </div>
-                        <div class="timeline-role-block">
-                            <p class="timeline-role">Undergraduate Research Assistant</p>
-                            <p class="timeline-team">Optimization Research · Applied ML</p>
-                        </div>
-                        <div class="timeline-key-skills">
-                            <span>Optimization</span>
-                            <span>Research</span>
-                            <span>AAAI</span>
-                        </div>
-                        <div class="timeline-description-full">
-                            <ul class="timeline-detail-list">
-                                <li>Developed a scalable clustering approach using mixed-integer programming for complex real-world datasets.</li>
-                                <li>Co-authored research accepted to the AAAI 2023 Conference.</li>
-                                <li>Built optimization scripts to improve robustness, performance, and sensitivity to outliers.</li>
-                            </ul>
-                        </div>
-                        <button class="timeline-expand-btn">
-                            View Details <i class="fas fa-chevron-down"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-reveal="up">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-date">Jan 2021 - Apr 2021</div>
-                    <div class="timeline-content">
-                        <div class="timeline-header-row">
-                            <h3 class="timeline-title">University of Toronto Machine Intelligence Club</h3>
-                            <div class="timeline-logo">
-                                <img src="images/uoft-logo.svg" alt="UofT Machine Intelligence Club">
-                            </div>
-                        </div>
-                        <div class="timeline-role-block">
-                            <p class="timeline-role">Project Lead</p>
-                            <p class="timeline-team">Applied Audio ML · Student Team Leadership</p>
-                        </div>
-                        <div class="timeline-key-skills">
-                            <span>Leadership</span>
-                            <span>Audio ML</span>
-                        </div>
-                        <div class="timeline-description-full">
-                            <ul class="timeline-detail-list">
-                                <li>Led a team of five students on an audio sequence modeling project for environmental noise detection.</li>
-                                <li>Optimized a pre-trained deep learning model and improved classification performance.</li>
-                                <li>Presented practical results to Aercoustics Engineering Ltd. for environmental analysis use cases.</li>
-                            </ul>
-                        </div>
-                        <button class="timeline-expand-btn">
-                            View Details <i class="fas fa-chevron-down"></i>
-                        </button>
-                    </div>
-                </div>
+                    </details>
             </div>
+        </article>
+
+        <div class="pair">
+            <article class="project">
+                <div class="shot" data-r><img src="project_images/rag-chatbot.webp" alt="Diagram of documents, a language model and custom functions connected in a retrieval pipeline" width="1200" height="800" loading="lazy"></div>
+                <div class="project-body" data-r>
+                    <h3>RAG Chatbot for Engineering Consulting Reports</h3>
+                    <p class="result">Approved for cloud deployment after a demo to VPs and senior leadership</p>
+                    <p>A capstone built for GEI Consultants that lets engineers ask questions of their own technical reports.</p>
+                    <p class="tags">Python, Flask, LLMs, ChatGPT API, Vector DBs</p>
+                    <details>
+                        <summary>Read the full story</summary>
+                        <div class="story">
+                            <dl>
+                                <div><dt>Challenge</dt><dd>GEI Consultants specializes in environmental, water resources, and geotechnical projects. Its engineers needed a way to quickly find information in technical reports accumulated over decades.</dd></div>
+                                <div><dt>Approach</dt><dd>Designed a full-stack RAG chatbot architecture integrating ChatGPT’s API, Hugging Face embeddings, and a vector database for document retrieval.</dd></div>
+                                <div><dt>Outcome</dt><dd>Processes 200+ documents with 85% accuracy in retrieval tasks, and cut information access time from hours to seconds.</dd></div>
+                            </dl>
+                            <h4>How it was built</h4>
+                            <ul><li>Document processing pipeline with OCR for legacy documents</li><li>Chunking and embedding generation using Hugging Face models</li><li>Scalable vector database integration for semantic search</li><li>Prompt engineering for effective RAG implementations</li><li>User-friendly web interface with chat history and document citations</li></ul>
+                            
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <article class="project">
+                <div class="shot" data-r><img class="top" src="project_images/audio-sequence.webp" alt="Sound waves turning into a spectrogram grid" width="1024" height="1024" loading="lazy"></div>
+                <div class="project-body" data-r>
+                    <h3>Audio Sequence Modeling for Noise Pollution</h3>
+                    <p class="result">20% better classification accuracy than baseline</p>
+                    <p>Environmental noise detection, led for the UofT Machine Intelligence Club with Aercoustics Engineering Ltd.</p>
+                    <p class="tags">Deep Learning, Audio Processing, Spectrograms, TensorFlow</p>
+                    <p><a class="link" href="https://utmist.gitlab.io/projects/wind-turbine-audibility/" target="_blank" rel="noopener noreferrer">View project page</a></p>
+                    <details>
+                        <summary>Read the full story</summary>
+                        <div class="story">
+                            <dl>
+                                <div><dt>Challenge</dt><dd>Environmental agencies needed better tools to detect and classify noise pollution in urban environments.</dd></div>
+                                <div><dt>Approach</dt><dd>Led a team of 5 students to optimize a pre-trained deep learning model for noise pollution detection, and managed data ingestion for processing audio spectrograms.</dd></div>
+                                <div><dt>Outcome</dt><dd>Classifies 12 urban noise types with 92% accuracy, a 20% improvement over baseline methods, supporting environmental decision-making for Aercoustics Engineering Ltd.</dd></div>
+                            </dl>
+                            <h4>How it was built</h4>
+                            <ul><li>Collection and preprocessing of 1000+ hours of urban audio data</li><li>Feature extraction using mel-spectrograms and MFCCs</li><li>Fine-tuning of pre-trained CNN and transformer architectures</li><li>Implementation of data augmentation techniques for robustness</li><li>Deployment of models on edge devices for real-time monitoring</li></ul>
+                            
+                        </div>
+                    </details>
+                </div>
+            </article>
         </div>
     </section>
 
-    <!-- ===================== SKILLS ===================== -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-head" data-reveal="up">
-                <span class="section-eyebrow">04 · Toolkit</span>
-                <h2 class="section-title" data-split>Skills</h2>
+    <section class="band field research" id="research">
+        <div class="research-text" data-r>
+            <h2>Scalable clustering, published at AAAI 2023</h2>
+            <p>Where should you place a few centres so that no data point is too far from one? I co-authored a method that finds the best possible answer on large datasets, instead of a good guess.</p>
+            <p class="tags">MILP, Optimization, Python, Visualization</p>
+            <p><a class="btn light" href="https://ojs.aaai.org/index.php/AAAI/article/view/25857" target="_blank" rel="noopener noreferrer">Read the paper</a></p>
+                    <details>
+                        <summary>Read the full story</summary>
+                        <div class="story">
+                            <dl>
+                                <div><dt>Challenge</dt><dd>Traditional clustering algorithms struggled with large operational datasets and outlier sensitivity.</dd></div>
+                                <div><dt>Approach</dt><dd>Working in the Data-Driven Decision Making Lab, developed a novel approach to the k-center clustering problem using mixed-integer linear programming, for datasets of more than a million points.</dd></div>
+                                <div><dt>Outcome</dt><dd>Achieved global optimality with significantly better robustness to outliers and cluster imbalances than heuristic methods.</dd></div>
+                            </dl>
+                            <h4>What the work covered</h4>
+                            <ul><li>Formulation of the generalized L1 k-center clustering problem as a MILP</li><li>Implementation of an efficient constraint generation algorithm</li><li>Theoretical analysis of solution optimality and complexity</li><li>Empirical evaluation across synthetic and real-world datasets</li><li>Benchmarking against state-of-the-art clustering algorithms</li></ul>
+                            
+                        </div>
+                    </details>
+        </div>
+        <figure class="lab" data-r>
+            <svg id="lab" viewBox="0 0 640 564" role="group" aria-label="Interactive clustering example with 48 points and three movable centres"></svg>
+            <div class="lab-bar">
+                <p id="labRead" aria-live="polite"></p>
+                <button class="btn light" id="labSolve" type="button">Find the best</button>
             </div>
-            <div class="skills-map" data-stagger>
+            <figcaption>Drag a centre. The three diamonds share one size: just big enough for every point to sit inside its nearest centre’s diamond. This is a 48-point toy, solved exactly in your browser.</figcaption>
+        </figure>
+    </section>
 
-                <div class="skill-map-card smc-blue">
-                    <div class="smc-header">
-                        <div class="smc-icon"><i class="fas fa-code"></i></div>
-                        <h3>Programming &amp; Automation</h3>
-                    </div>
-                    <div class="smc-tags">
-                        <span>Python</span><span>Java</span><span>JavaScript</span>
-                        <span>Spring Boot</span><span>Flask</span><span>PySpark</span>
-                        <span>Apache Airflow</span><span>Docker</span><span>Kubernetes</span>
-                        <span>CI/CD</span><span>Git</span><span>C</span><span>R</span><span>MATLAB</span>
-                    </div>
-                </div>
-
-                <div class="skill-map-card smc-green">
-                    <div class="smc-header">
-                        <div class="smc-icon"><i class="fas fa-brain"></i></div>
-                        <h3>Machine Learning &amp; AI</h3>
-                    </div>
-                    <div class="smc-tags">
-                        <span>Scikit-learn</span><span>Pandas</span><span>NumPy</span>
-                        <span>TensorFlow</span><span>PyTorch</span><span>XGBoost</span>
-                        <span>Deep Learning</span><span>LLMs</span><span>Generative AI</span>
-                        <span>MLOps</span><span>RAG</span><span>Computer Vision</span>
-                        <span>Predictive Modeling</span><span>Optimization</span>
-                    </div>
-                </div>
-
-                <div class="skill-map-card smc-teal">
-                    <div class="smc-header">
-                        <div class="smc-icon"><i class="fas fa-cloud"></i></div>
-                        <h3>Cloud &amp; Tools</h3>
-                    </div>
-                    <div class="smc-tags">
-                        <span>Google Cloud Platform</span><span>AWS</span><span>Azure</span>
-                        <span>BigQuery</span><span>Databricks</span><span>Vertex AI</span>
-                        <span>Power BI</span><span>Jira</span><span>Confluence</span><span>APIs</span>
-                    </div>
-                </div>
-
-                <div class="skill-map-card smc-violet">
-                    <div class="smc-header">
-                        <div class="smc-icon"><i class="fas fa-database"></i></div>
-                        <h3>Data &amp; Databases</h3>
-                    </div>
-                    <div class="smc-tags">
-                        <span>SQL</span><span>Data Modeling</span><span>Data Validation</span>
-                        <span>Data Cleaning</span><span>Data Profiling</span>
-                        <span>Execution Plan Analysis</span><span>Microsoft Excel</span>
-                    </div>
-                </div>
-
-                <div class="skill-map-card smc-amber">
-                    <div class="smc-header">
-                        <div class="smc-icon"><i class="fas fa-users"></i></div>
-                        <h3>Professional Skills</h3>
-                    </div>
-                    <div class="smc-tags">
-                        <span>Team Leadership</span><span>Communication</span>
-                        <span>Project Management</span><span>Problem Solving</span>
-                        <span>Data Storytelling</span><span>Time Management</span>
-                        <span>Mentoring</span><span>Business Strategy</span>
-                    </div>
-                </div>
-
-            </div>
+    <section class="band" id="skills">
+        <h2 data-r>Skills</h2>
+        <div class="skills">
+            <div class="skill" data-r><h3>Machine Learning &amp; AI</h3><ul><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>TensorFlow</li><li>PyTorch</li><li>XGBoost</li><li>Deep Learning</li><li>LLMs</li><li>Generative AI</li><li>MLOps</li><li>RAG</li><li>Computer Vision</li><li>Predictive Modeling</li><li>Optimization</li></ul></div>
+            <div class="skill" data-r><h3>Programming &amp; Automation</h3><ul><li>Python</li><li>Java</li><li>JavaScript</li><li>Spring Boot</li><li>Flask</li><li>PySpark</li><li>Apache Airflow</li><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Git</li><li>C</li><li>R</li><li>MATLAB</li></ul></div>
+            <div class="skill" data-r><h3>Cloud &amp; Tools</h3><ul><li>Google Cloud Platform</li><li>AWS</li><li>Azure</li><li>BigQuery</li><li>Databricks</li><li>Vertex AI</li><li>Power BI</li><li>Jira</li><li>Confluence</li><li>APIs</li></ul></div>
+            <div class="skill" data-r><h3>Data &amp; Databases</h3><ul><li>SQL</li><li>Data Modeling</li><li>Data Validation</li><li>Data Cleaning</li><li>Data Profiling</li><li>Execution Plan Analysis</li><li>Microsoft Excel</li></ul></div>
+            <div class="skill" data-r><h3>Professional</h3><ul><li>Team Leadership</li><li>Communication</li><li>Project Management</li><li>Problem Solving</li><li>Data Storytelling</li><li>Time Management</li><li>Mentoring</li><li>Business Strategy</li></ul></div>
         </div>
     </section>
 
-    <!-- ===================== PROJECTS ===================== -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <div class="section-head" data-reveal="up">
-                <span class="section-eyebrow">05 · Selected Work</span>
-                <h2 class="section-title" data-split>Projects</h2>
+    <section class="band" id="education">
+        <h2 data-r>Education</h2>
+        <div class="school" data-r>
+            <img src="images/uoft-logo.svg" alt="" width="88" height="88" loading="lazy">
+            <div>
+                <h3>University of Toronto</h3>
+                <p>BASc in Engineering Science, Machine Intelligence Major</p>
+                <p class="muted">Graduated April 2025, Toronto, Canada</p>
             </div>
-            <div class="projects-grid" data-stagger>
-
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="project_images/image_room.png" alt="Home AI Interior Designer">
-                        <span class="project-badge">Personal</span>
-                    </div>
-                    <div class="project-content">
-                        <h3>Home AI Interior Designer</h3>
-                        <div class="project-tech-stack">
-                            <span>Stable Diffusion</span>
-                            <span>GPT-4</span>
-                            <span>JavaScript</span>
-                            <span>React</span>
-                            <span>Python</span>
-                            <span>DALL-E 3</span>
-                        </div>
-                        <p class="project-tagline"><i class="fas fa-trophy"></i> Winner, AMD Canada-wide Innovation Showcase</p>
-                        <button class="see-more-btn">
-                            See More <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="project-summary">
-                            <div class="project-section">
-                                <h4><i class="fas fa-question-circle"></i> Challenge</h4>
-                                <p>Visualizing bedroom designs based on user-provided style descriptions is often difficult and requires expensive interior design consultations.</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-lightbulb"></i> Approach</h4>
-                                <p>Created an app that lets users input their preferred bedroom style, then uses AI to generate photorealistic bedroom design visualizations.</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-chart-line"></i> Outcome</h4>
-                                <p>Won the AMD Canada-wide Innovation Showcase Competition with this project. Users can generate customized bedroom designs in seconds without design expertise.</p>
-                            </div>
-                        </div>
-                        <div class="project-expanded-content">
-                            <p>The Home AI project leverages cutting-edge AI technologies to make bedroom design accessible to everyone. This web application allows users to enter natural language descriptions of their ideal bedroom styling and generates photorealistic visualizations of those designs.</p>
-                            <p>Key technical features:</p>
-                            <ul>
-                                <li>Fine-tuned Stable Diffusion model specifically for interior bedroom designs</li>
-                                <li>Flask backend with efficient prompt engineering and image processing pipeline</li>
-                                <li>React frontend for intuitive user experience and responsive design</li>
-                                <li>GPT-4 integration to translate user descriptions into optimal prompts for image generation</li>
-                                <li>Advanced image refinement techniques to ensure photorealistic outputs</li>
-                            </ul>
-                            <p>This project won the AMD Canada-wide Innovation Showcase Competition for its innovative approach to accessibility in interior design. It demonstrates the potential of AI to democratize creative fields previously limited to professionals with specialized training.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="project_images/gei_chatbot.png" alt="RAG Chatbot for Engineering Reports">
-                        <span class="project-badge">Capstone</span>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-partner">
-                            <img src="images/GEIlg_800_800_s.png" alt="GEI Consultants">
-                            <span>Built for GEI Consultants</span>
-                        </div>
-                        <h3>RAG Chatbot for Engineering Consulting Reports</h3>
-                        <div class="project-tech-stack">
-                            <span>Python</span>
-                            <span>Vector DBs</span>
-                            <span>LLMs</span>
-                            <span>ChatGPT API</span>
-                            <span>Flask</span>
-                        </div>
-                        <p class="project-tagline"><i class="fas fa-check-circle"></i> Approved for cloud deployment after VP demo</p>
-                        <button class="see-more-btn">
-                            See More <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="project-summary">
-                            <div class="project-section">
-                                <h4><i class="fas fa-question-circle"></i> Challenge</h4>
-                                <p>Engineering consultants needed a way to quickly access information from large volumes of technical reports.</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-lightbulb"></i> Approach</h4>
-                                <p>Designed a full-stack RAG chatbot architecture integrating ChatGPT's API, Hugging Face embeddings, and a vector database for document retrieval.</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-chart-line"></i> Outcome</h4>
-                                <p>Delivered a system capable of processing 200+ documents, received approval for cloud deployment after successful demo to VPs and senior leadership.</p>
-                            </div>
-                        </div>
-                        <div class="project-expanded-content">
-                            <p>This capstone project was developed for GEI Consultants, Inc., a leading engineering consulting firm specializing in environmental, water resources, and geotechnical projects. The problem they faced was information retrieval from thousands of technical reports accumulated over decades.</p>
-                            <p>I designed a comprehensive solution featuring:</p>
-                            <ul>
-                                <li>Document processing pipeline with OCR for legacy documents</li>
-                                <li>Chunking and embedding generation using Hugging Face models</li>
-                                <li>Scalable vector database integration for semantic search</li>
-                                <li>Prompt engineering for effective RAG implementations</li>
-                                <li>User-friendly web interface with chat history and document citations</li>
-                            </ul>
-                            <p>The system demonstrated 85% accuracy in retrieval tasks and reduced information access time from hours to seconds.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="project_images/clustering.png.png" alt="Scalable Clustering Algorithm">
-                        <span class="project-badge">Research</span>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-partner">
-                            <img src="images/uoft-logo.svg" alt="University of Toronto">
-                            <span>Data-Driven Decision Making Lab, UofT</span>
-                        </div>
-                        <h3>Scalable Clustering Algorithm</h3>
-                        <div class="project-tech-stack">
-                            <span>MILP</span>
-                            <span>Optimization</span>
-                            <span>Python</span>
-                            <span>Visualization</span>
-                        </div>
-                        <div class="paper-link">
-                            <a href="https://ojs.aaai.org/index.php/AAAI/article/view/25857" target="_blank" rel="noopener noreferrer">
-                                <i class="fas fa-file-alt"></i> Published in AAAI 2023
-                            </a>
-                        </div>
-                        <button class="see-more-btn">
-                            See More <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="project-summary">
-                            <div class="project-section">
-                                <h4><i class="fas fa-question-circle"></i> Challenge</h4>
-                                <p>Traditional clustering algorithms struggled with large operational datasets and outlier sensitivity.</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-lightbulb"></i> Approach</h4>
-                                <p>Developed a novel clustering algorithm using mixed-integer programming for large operational datasets (1MM+ data points).</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-chart-line"></i> Outcome</h4>
-                                <p>Co-authored publication accepted for AAAI 2023 Conference, created a more robust clustering method that handles outliers and cluster imbalances better.</p>
-                            </div>
-                        </div>
-                        <div class="project-expanded-content">
-                            <p>This research project addressed fundamental limitations in existing clustering algorithms. Working in the Data-Driven Decision Making Lab at the University of Toronto, I developed a novel approach to the k-center clustering problem using mixed-integer linear programming.</p>
-                            <p>Key innovations included:</p>
-                            <ul>
-                                <li>Formulation of the generalized L1 k-center clustering problem as a MILP</li>
-                                <li>Implementation of an efficient constraint generation algorithm</li>
-                                <li>Theoretical analysis of solution optimality and complexity</li>
-                                <li>Empirical evaluation across synthetic and real-world datasets</li>
-                                <li>Benchmarking against SOTA clustering algorithms</li>
-                            </ul>
-                            <p>The research demonstrated that our approach achieved global optimality with significantly better robustness to outliers compared to heuristic methods. The paper was accepted for publication at the AAAI 2023 Conference, one of the premier venues in artificial intelligence research.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image-container">
-                        <img src="project_images/audio_seq.png.png" alt="Audio Sequence Modeling">
-                        <span class="project-badge">UofT MI Club</span>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-partner">
-                            <img src="images/uoft-logo.svg" alt="University of Toronto">
-                            <span>With Aercoustics Engineering Ltd.</span>
-                        </div>
-                        <h3>Audio Sequence Modeling for Noise Pollution</h3>
-                        <div class="project-tech-stack">
-                            <span>Deep Learning</span>
-                            <span>Audio Processing</span>
-                            <span>Spectrograms</span>
-                            <span>TensorFlow</span>
-                        </div>
-                        <p class="project-tagline"><i class="fas fa-arrow-trend-up"></i> +20% classification accuracy over baseline</p>
-                        <button class="see-more-btn">
-                            See More <i class="fas fa-chevron-down"></i>
-                        </button>
-                        <div class="project-summary">
-                            <div class="project-section">
-                                <h4><i class="fas fa-question-circle"></i> Challenge</h4>
-                                <p>Environmental agencies needed better tools to detect and classify noise pollution in urban environments.</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-lightbulb"></i> Approach</h4>
-                                <p>Optimized a pre-trained deep learning model for noise pollution detection and managed data ingestion for processing audio spectrograms.</p>
-                            </div>
-                            <div class="project-section">
-                                <h4><i class="fas fa-chart-line"></i> Outcome</h4>
-                                <p>Boosted classification accuracy by 20%, delivering data-driven solutions to support environmental decision-making for Aercoustics Engineering Ltd.</p>
-                            </div>
-                        </div>
-                        <div class="project-expanded-content">
-                            <p>As project lead for the University of Toronto Machine Intelligence Club, I led a team of 5 students to develop an audio classification system for environmental noise monitoring. This project was conducted in collaboration with Aercoustics Engineering Ltd.</p>
-                            <div class="paper-link">
-                                <a href="https://utmist.gitlab.io/projects/wind-turbine-audibility/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fas fa-link"></i> View Project Page
-                                </a>
-                            </div>
-                            <p>Our technical approach included:</p>
-                            <ul>
-                                <li>Collection and preprocessing of 1000+ hours of urban audio data</li>
-                                <li>Feature extraction using mel-spectrograms and MFCCs</li>
-                                <li>Fine-tuning of pre-trained CNN and transformer architectures</li>
-                                <li>Implementation of data augmentation techniques for robustness</li>
-                                <li>Deployment of models on edge devices for real-time monitoring</li>
-                            </ul>
-                            <p>The final system could classify 12 different urban noise types with 92% accuracy, representing a 20% improvement over baseline methods. The project resulted in a deployed solution that helps environmental agencies monitor and regulate noise pollution in urban settings.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+            <a class="btn quiet" href="courses.html">View key courses</a>
         </div>
     </section>
 
-    <!-- ===================== CONTACT ===================== -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <div class="section-head" data-reveal="up">
-                <span class="section-eyebrow">06 · Get In Touch</span>
-                <h2 class="section-title" data-split>Let's Build Something</h2>
-                <p class="section-lede">Have a role, a project, or a problem worth solving? I'd love to hear about it.</p>
-            </div>
-            <div class="contact-content">
-                <div class="contact-info" data-stagger>
-                    <a class="contact-item" href="mailto:hkhurram122@gmail.com">
-                        <i class="fas fa-envelope"></i>
-                        <div><span class="contact-label">Email</span><p>hkhurram122@gmail.com</p></div>
-                    </a>
-                    <a class="contact-item" href="tel:+14379906365">
-                        <i class="fas fa-phone"></i>
-                        <div><span class="contact-label">Phone</span><p>(437) 990-6365</p></div>
-                    </a>
-                    <a class="contact-item" href="https://linkedin.com/in/hkhurram147" target="_blank" rel="noopener">
-                        <i class="fab fa-linkedin"></i>
-                        <div><span class="contact-label">LinkedIn</span><p>linkedin.com/in/hkhurram147</p></div>
-                    </a>
-                    <a class="contact-item" href="https://github.com/hkhurram147" target="_blank" rel="noopener">
-                        <i class="fab fa-github"></i>
-                        <div><span class="contact-label">GitHub</span><p>github.com/hkhurram147</p></div>
-                    </a>
-                </div>
-                <div class="contact-form" data-reveal="right">
-                    <form id="contactForm" action="https://formspree.io/f/xkgjqnwy" method="POST">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="name">Name</label>
-                                <input type="text" id="name" name="name" placeholder="Your name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Email</label>
-                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Tell me about it..." required></textarea>
-                        </div>
-                        <div id="form-status"></div>
-                        <button type="submit" class="btn primary">Send Message <i class="fas fa-paper-plane"></i></button>
-                    </form>
-                </div>
-            </div>
+    <section class="band field contact" id="contact">
+        <div data-r>
+            <h2>Let’s build something</h2>
+            <p>Have a role, a project, or a problem worth solving? I’d love to hear about it.</p>
+            <dl class="reach">
+                <div><dt>Email</dt><dd><a href="mailto:hkhurram122@gmail.com">hkhurram122@gmail.com</a></dd></div>
+                <div><dt>Phone</dt><dd><a href="tel:+14379906365">(437) 990-6365</a></dd></div>
+                <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/hkhurram147" target="_blank" rel="noopener">linkedin.com/in/hkhurram147</a></dd></div>
+                <div><dt>GitHub</dt><dd><a href="https://github.com/hkhurram147" target="_blank" rel="noopener">github.com/hkhurram147</a></dd></div>
+            </dl>
         </div>
+        <form id="contactForm" action="https://formspree.io/f/xkgjqnwy" method="POST" data-r>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button type="submit" class="btn light">Send message</button>
+            <div id="form-status" role="status"></div>
+        </form>
     </section>
+    </main>
 
-    <!-- ===================== FOOTER ===================== -->
     <footer class="site-footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a href="#home" class="logo">HK</a>
-                <p>Data · Machine Learning · Cloud.<br>Built with care in Toronto.</p>
-            </div>
-            <ul class="footer-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/hkhurram147" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/hkhurram147" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="mailto:hkhurram122@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
-            </div>
-        </div>
-        <div class="container footer-bottom">
-            <p>&copy; <span class="footer-year">2026</span> Hassan Khurram. All rights reserved.</p>
-            <p>Designed &amp; built by Hassan Khurram</p>
-        </div>
+        <p>&copy; <span class="footer-year">2026</span> Hassan Khurram</p>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="https://linkedin.com/in/hkhurram147" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/hkhurram147" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
     </footer>
 
-    <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
-
-    <script src="js/script.js?v=20260903"></script>
-    <script src="js/form-handler.js?v=20260903"></script>
+    <script src="js/script.js?v=20261225"></script>
+    <script src="js/form-handler.js?v=20261225"></script>
 </body>
 </html>
