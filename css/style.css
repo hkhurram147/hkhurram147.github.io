@@ -141,7 +141,12 @@ nav a:hover::after, nav a[aria-current]::after { transform: none; }
 /* Projects */
 .shot { overflow: hidden; border-radius: 14px; background: var(--line); }
 .shot img { width: 100%; height: 100%; object-fit: cover; }
-.shot img.top { object-position: 50% 0; }
+.voice { position: relative; background: #161b45; }
+.voice canvas { display: block; width: 100%; height: 100%; }
+.voice button { position: absolute; top: 8px; right: 8px; width: 44px; height: 44px; background: none; border: 0; border-radius: 10px; cursor: pointer; opacity: .7; transition: opacity .2s; }
+.voice button:hover, .voice button:focus-visible { opacity: 1; }
+.voice button::before { content: ""; display: block; width: 4px; height: 14px; margin: auto; border: solid #fff; border-width: 0 4px; }
+.voice button.paused::before { width: 0; height: 0; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent #fff; }
 .wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px 6vw; }
 .wide .shot { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
 .wide h3 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.12; }
@@ -161,7 +166,7 @@ details[open] summary::after { rotate: 225deg; margin-top: 5px; }
 .story dl > div + div { margin-top: 14px; }
 .story dt, .story h4 { font-weight: 600; font-size: 1rem; }
 .story dd { color: var(--muted); }
-.story h4 { margin-top: 22px; }
+.story h4, .story .note { margin-top: 22px; }
 .story li { position: relative; padding-left: 20px; margin-top: 8px; color: var(--muted); }
 
 /* Research */

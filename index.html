@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://hkhurram147.github.io/images/share.jpg">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/style.css?v=20261225b">
+    <link rel="stylesheet" href="css/style.css?v=20261225c">
 
     <!-- Apply the saved theme before first paint to avoid a flash -->
     <script>
@@ -205,7 +205,10 @@
                 </div>
             </article>
             <article class="project">
-                <div class="shot" data-r><img class="top" src="project_images/audio-sequence.webp" alt="Sound waves turning into a spectrogram grid" width="1024" height="1024" loading="lazy"></div>
+                <div class="shot voice" data-r>
+                    <canvas id="voice" data-src="project_images/voice-spectrogram.webp" role="img" aria-label="Animation of a spoken sentence turning from a sound wave into a spectrogram: Hi, I’m Hassan. I teach machines to listen."></canvas>
+                    <button id="voiceToggle" type="button" aria-label="Pause animation"></button>
+                </div>
                 <div class="project-body" data-r>
                     <h3>Audio Sequence Modeling for Noise Pollution</h3>
                     <p class="result">20% better classification accuracy than baseline</p>
@@ -222,7 +225,7 @@
                             </dl>
                             <h4>How it was built</h4>
                             <ul><li>Collection and preprocessing of 1000+ hours of urban audio data</li><li>Feature extraction using mel-spectrograms and MFCCs</li><li>Fine-tuning of pre-trained CNN and transformer architectures</li><li>Implementation of data augmentation techniques for robustness</li><li>Deployment of models on edge devices for real-time monitoring</li></ul>
-                            
+                            <p class="muted note">The animation above is a real mel-spectrogram, computed from a computer-generated voice. It is not project data.</p>
                         </div>
                     </details>
                 </div>
@@ -319,7 +322,8 @@
         </ul>
     </footer>
 
-    <script src="js/script.js?v=20261225b"></script>
-    <script src="js/form-handler.js?v=20261225b"></script>
+    <script src="js/script.js?v=20261225c"></script>
+    <script src="js/voice.js?v=20261225c"></script>
+    <script src="js/form-handler.js?v=20261225c"></script>
 </body>
 </html>
